@@ -18,31 +18,6 @@ REST API backend untuk mengelola **Katalog Paket Servis Kendaraan** menggunakan 
 
 ---
 
-## Cara Instalasi
-
-Jalankan dari folder project:
-
-```bash
-# 1. Install dependency PHP
-composer install
-
-# 2. Salin konfigurasi environment (Windows: copy .env.example .env)
-cp .env.example .env
-
-# 3. Generate application key
-php artisan key:generate
-
-# 4. Siapkan database SQLite (default .env.example)
-#    Windows PowerShell: New-Item database\database.sqlite -ItemType File -Force
-touch database/database.sqlite
-
-# 5. Jalankan migration dan seeder (5 paket servis + akun demo)
-php artisan migrate --seed
-
-# 6. Jalankan server lokal
-php artisan serve
-```
-
 > Jika memakai **MySQL**, ubah `DB_CONNECTION=mysql`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di `.env`, buat database-nya, lalu jalankan `php artisan migrate --seed`.
 >
 > Untuk mengulang dari database bersih: `php artisan migrate:fresh --seed`.
